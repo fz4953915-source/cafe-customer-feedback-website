@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cafe Customer Feedback Survey</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;background:#fff8f0;text-align:center;padding:20px}
+h1{color:#6f4e37}
+.box{background:white;padding:20px;border-radius:15px;margin:15px auto;max-width:500px}
+</style>
+</head>
+<body>
+<h1>Cafe Customer Feedback Survey</h1>
+<div class="box">
+<p><b>Student Name:</b> Fatima Zahra</p>
+<p><b>Roll Number:</b> 262301018</p>
+<p><b>Project No:</b> 18</p>
+</div>
+<div class="box">
+<h2>Project Overview</h2>
+<p>A cafe collects customer feedback to understand satisfaction with food, service, price and ambience.</p>
+<p>Total Responses: 150</p>
+<p>Survey Period: 1 January 2026 to 30 June 2026</p>
+</div>
+<div class="box">
+<h2>Rating Aspects</h2>
+<p>Food Quality</p>
+<p>Staff Service</p>
+<p>Price / Value</p>
+<p>Ambience</p>
+</div>
+</body>
+</html>
